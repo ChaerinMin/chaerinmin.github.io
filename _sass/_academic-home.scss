@@ -149,6 +149,7 @@
   .paper-box-text h2 a:hover { text-decoration: underline; }
   .paper-box-text p { margin: 0 0 7px; }
   .paper-box-text p:last-child { margin-bottom: 0; }
+  .paper-box-text p > a, .paper-box-text p > a:hover { text-decoration: none; }
   .badge { top: 0; left: 0; margin: 0; padding: 3px 9px; z-index: 1; background: #293d52; color: #fff; border-radius: 5px 0 5px 0; font-size: 11px; font-weight: 600; line-height: 1.6; }
   .site-update-band { flex-shrink: 0; width: calc(100% - 64px); max-width: 896px; margin: 32px auto 0; padding: 18px 24px; border-top: 1px solid #e8ebee; background: linear-gradient(to bottom, #f7f8f9 0%, #fff 100%); color: #777d84; font-size: 12px; line-height: 1.5; text-align: center; }
 

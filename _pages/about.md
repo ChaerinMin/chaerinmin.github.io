@@ -88,7 +88,7 @@ I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
 
 <span style="color:black">ECCV 2026</span> <!--<span style="color:brown">oral pitch</span>-->
 
-[**Paper**](pdf/motionsplicer.pdf) [**Project**](https://ivl.cs.brown.edu/motionsplicer/)  [**Code**](https://github.com/ChaerinMin/MotionSplicer)
+[Paper](pdf/motionsplicer.pdf) / [Project](https://ivl.cs.brown.edu/motionsplicer/) / [Code](https://github.com/ChaerinMin/MotionSplicer)
 </div>
 </div>
 
@@ -102,7 +102,7 @@ I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
 
 <span style="color:black">ICRA 2026</span> <!--<span style="color:brown">oral pitch</span>-->
 
-[**Paper**](pdf/sloft.pdf)  [**Video**](images/SLoFT.mp4)  [**Poster**](pdf/sloft_poster.pdf)
+[Paper](pdf/sloft.pdf) / [Video](images/SLoFT.mp4) / [Poster](pdf/sloft_poster.pdf)
 </div>
 </div>
 
@@ -120,7 +120,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 <span style="color:black">CVPR 2025 <span class="recognition-chip">Highlight</span></span> (Top <span style="color:#CC0000">2.98%</span> of valid submissions)
 
 <!-- <span style="color:grey">In Submission</span> -->
-[**Paper**](https://arxiv.org/abs/2412.02690) [**Project**](https://ivl.cs.brown.edu/research/foundhand.html) [**Code**](https://github.com/arthurchen0518/FoundHand) [**Demo**](https://huggingface.co/spaces/Chaerin5/FoundHand)
+[Paper](https://arxiv.org/abs/2412.02690) / [Project](https://ivl.cs.brown.edu/research/foundhand.html) / [Code](https://github.com/arthurchen0518/FoundHand) / [Demo](https://huggingface.co/spaces/Chaerin5/FoundHand)
 
 </div>
 </div>
@@ -151,7 +151,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 
 <span style="color:black">IROS 2024</span> <!--<span style="color:brown">oral pitch</span>-->
 
-[**Paper**](https://ieeexplore.ieee.org/abstract/document/10802100) [**Project**](https://chaerinmin.github.io/TSDF-sampling/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> [**Code**](https://github.com/ChaerinMin/TSDF-sampling)
+[Paper](https://ieeexplore.ieee.org/abstract/document/10802100) / [Project](https://chaerinmin.github.io/TSDF-sampling/) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong> / [Code](https://github.com/ChaerinMin/TSDF-sampling)
 
 </div>
 </div>
@@ -165,7 +165,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 
 <span style="color:black">WACV 2023</span>
 
-[**Paper**](https://openaccess.thecvf.com/content/WACV2023/html/Min_Meta-Learning_for_Adaptation_of_Deep_Optical_Flow_Networks_WACV_2023_paper.html) [**Video**](https://youtu.be/07pSNV6rBj4) [**Code**](https://github.com/ChaerinMin/MLOF)
+[Paper](https://openaccess.thecvf.com/content/WACV2023/html/Min_Meta-Learning_for_Adaptation_of_Deep_Optical_Flow_Networks_WACV_2023_paper.html) / [Video](https://youtu.be/07pSNV6rBj4) / [Code](https://github.com/ChaerinMin/MLOF)
 
 <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 <!-- - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
