@@ -27,7 +27,8 @@ layout: compress
                 {% include author-profile.html %}
                 <div class="academic-intro__copy">{{ home_sections[0] }}</div>
               </header>
-              {{ home_sections[1] }}
+              {% assign home_body = home_sections[1] | split: '<footer class="site-update-band">' %}
+              {{ home_body[0] }}
             {% else %}
               {{ content }}
             {% endif %}
@@ -35,6 +36,10 @@ layout: compress
         </div>
       </article>
     </div>
+
+    {% if page.permalink == "/" and home_body.size > 1 %}
+      <footer class="site-update-band">{{ home_body[1] }}
+    {% endif %}
 
     {% include scripts.html %}
 
