@@ -17,46 +17,42 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-# About 
+<!-- # About  -->
 
-I am a fourth year Ph.D. student at [Brown University](https://www.brown.edu/), working with [Prof. Srinath Sridhar](https://cs.brown.edu/people/ssrinath/index.html).
-<!-- My research interest lies in Computer Vision in 3D.
-I'm currently exploring 3D reconstruction, visual localization, and user interaction. -->
-My research focuses on <span style="background: #2c3e50; color: #fff; font-weight: 700; padding: 2px 9px; border-radius: 4px; font-size: 0.85em; letter-spacing: 0.6px; text-transform: uppercase;">Spatial Intelligence</span>: building AI systems that can perceive, generate, and reason the space and time of the 3D physcial world.
-
-Before coming to Brown, I received by Master's degree in Computer Science at [Hanyang University](https://www.hanyang.ac.kr/web/eng), advised by [Prof. Jongwoo Lim](https://rvlab.snu.ac.kr/people/jwlim).
-I completed my Bachelor's degree at [University of Seoul](https://www.uos.ac.kr/en/main.do).
-Feel free to reach out to me for future exciting collaboration!
+I am a 4th-year PhD student in Computer Science at [Brown University](https://www.brown.edu/), advised by [Prof. Srinath Sridhar](https://cs.brown.edu/people/ssrinath/index.html) at the [Interactive 3D Vision & Learning Lab](https://ivl.cs.brown.edu/).
+<!-- My research focuses on <span style="background: #2c3e50; color: #fff; font-weight: 700; padding: 2px 9px; border-radius: 4px; font-size: 0.85em; letter-spacing: 0.6px; text-transform: uppercase;">Spatial Intelligence</span>: building AI systems that can perceive, generate, and reason the space and time of the 3D physcial world. -->
+I spent Summer 2025 and 2026 at Google as a Student Researcher.
+Previsouly, I received my M.S. in Computer Science at [Hanyang University](https://www.hanyang.ac.kr/web/eng), advised by [Prof. Jongwoo Lim](https://rvlab.snu.ac.kr/people/jwlim).
+I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
 
 <!-- intro-end -->
 
-# 📢 News 
-- *2026.07*: I’m selected as a [Outstanding Reviewer](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer) of ECCV 2026!
-- *2026.06*: [MotionSplicer]() is accepted to ECCV 2026! See you at Malmö&nbsp;🇸🇪
-- *2026.05*: I'm excited to return to [Google](https://about.google/) as a Student Researcher for Summer 2026!
+# News 📌
+- **July 2026** Selected as a [Outstanding Reviewer](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer) of ECCV 2026.
+- **June 2026** [MotionSplicer](https://ivl.cs.brown.edu/motionsplicer/) accepted to ECCV 2026.
+- **May 2026** Returned to [Google](https://about.google/) as a Student Researcher.
 
 <details>
   <summary> &nbsp; Click to Expand</summary>
 
   <article markdown="1" class="post-content">
-  - *2026.01*: My work during Google internship, [SLoFT](), is accepted to ICRA 2026. See you at Vienna :austria:!
-  - *2025.12*: [1st 4DWorldModels workshop](https://ivl.cs.brown.edu/4dworldmodels) has been accepted to CVPR 2026!
-  - *2025.05*: I'm selected as a [Outstanding Reviewer](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) of CVPR 2025!
-  - *2025.06*: I'm excited to join [Google](https://about.google/) as a Student Researcher. See you at Mountain View!
-  - *2025.04*: [FoundHand](https://arxiv.org/abs/2412.02690) is accepted to CVPR 2025 as Highlight! Try our [**demo**](https://huggingface.co/spaces/Chaerin5/FoundHand)🤗 and see you at Nashville&nbsp;🎸
-  - *2025.03*: I successfully defended my candidacy.
-  - *2024.06*: [TSDF-Sampling](https://ieeexplore.ieee.org/abstract/document/10802100) is accepted to IROS 2024! See you at Abu Dhabi&nbsp;🐪
+  - **January 2026** [SLoFT](http://127.0.0.1:4000/pdf/sloft.pdf) accepted to ICRA 2026.
+  - **December 2025** [1st 4DWorldModels workshop](https://ivl.cs.brown.edu/4dworldmodels) accepted to CVPR 2026.
+  - **May 2025** Selected as a [Outstanding Reviewer](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) of CVPR 2025.
+  - **June 2025** Joined [Google](https://about.google/) as a Student Researcher.
+  - **April 2025** [FoundHand](https://arxiv.org/abs/2412.02690) accepted to CVPR 2025 as Highlight.
+  - **June 2024** [TSDF-Sampling](https://ieeexplore.ieee.org/abstract/document/10802100) accepted to IROS 2024.
   <!-- - *2024.04*: Presented GenHeld at [**NASA event**](pdf/nasa.pdf) and [**NYC Vision Day**](pdf/nyc.pdf). -->
-  - *2023.06*: Successfully defended my [**Master's thesis**](pdf/thesis.pdf)!
+  - **June 2023** Successfully defended my [Master's thesis](pdf/thesis.pdf).
   <!-- and joined [Interactive 3D Vision & Learning Lab](https://ivl.cs.brown.edu/). -->
-  - *2023.01*: [MLOF](https://openaccess.thecvf.com/content/WACV2023/html/Min_Meta-Learning_for_Adaptation_of_Deep_Optical_Flow_Networks_WACV_2023_paper.html) is accepted to WACV 2023! See you at Hawaii&nbsp;🏝️
-  - *2022.12*: Granted a 9M KRW scholarship from LG Electronics!
+  - **January 2023** [MLOF](https://openaccess.thecvf.com/content/WACV2023/html/Min_Meta-Learning_for_Adaptation_of_Deep_Optical_Flow_Networks_WACV_2023_paper.html) accepted to WACV 2023.
+  - **December 2022** Awarded LG Electronics Scholarship (9M KRW).
   <!-- - *2022.03*: Recieved a [**patent**](pdf/patent.pdf) about event cameras.  -->
   <!-- &nbsp;🎉🎉 -->
   </article>
 </details>
 
-# 📝 Publications 
+# Publications 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ECCV 2026</div><img src='images/motionsplicer.gif' alt="sym" width="90%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -150,7 +146,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 <!-- - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 </div>
 </div>
-# 💻 Research Experiences
+# Experiences
 <div style="display: flex; align-items: center; margin-bottom: 20px; margin-top: 20px;">
   <img src="images/google_logo.jpg" alt="logo" style="margin-right: 45px; margin-left: 25px; width: 130px;" />
   <div style="text-align: left; line-height: 1.2;">
@@ -160,7 +156,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
     <p style="font-size: 1.0em;">Student Researcher (mentor: <a href="https://www.linkedin.com/in/hongsheng-yu-05788059/">Hongsheng Yu</a>)</p>
     <p style="font-size: 1.0em;">Mountain View / San Jose, CA</p>
     <p><em>Visual localization -> ICRA 2026</em></p>
-    <p style="font-size: 1.0em;">06/2025 - 09/2025, 06/2026 - Current</p>
+    <p style="font-size: 1.0em;">06/2025 - 09/2025, 05/2026 - 12/2026</p>
   </div>
 </div>
 
@@ -208,7 +204,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 <!-- - *2021.09 - 2023.05,* [Computer vision Lab](https://rvlab.snu.ac.kr/), HYU
   - Master’s Research Assistant, Cross-domain generalization in optical flow -> WACV 2023 --> 
 
-# 🎖 Honors and Awards
+# Honors and Awards
 
 <details>
   <summary class="post-content"> &nbsp; Click to Expand </summary>
@@ -222,12 +218,12 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
   </article>
 </details>
 
-# 📖 Services
+# Services
 - Reviewer for T-PAMI'24, SIGGRAPHP'25, AAAI'26, WACV'26, CVPR'24'25'26, ECCV'24'26, RA-L'26
 - ⭐️ <span class="recognition-chip">Outstanding reviewer</span> ⭐️ of [CVPR 2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) and [ECCV 2026](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer)
 - Junior Organizer for [1st 4DWorldModels Workshop](https://ivl.cs.brown.edu/4dworldmodels) at CVPR 2026
 
-# 📖 Educations
+# Educations
 <!-- <details>
   <summary class="post-conent"> &nbsp; Click to Expand </summary>
   <article markdown="1" class="post-content"> -->

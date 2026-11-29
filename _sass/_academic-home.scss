@@ -33,7 +33,7 @@
   .author__urls-wrapper { display: block; grid-column: 1; grid-row: 3; position: static; margin: 4px 0 0; }
   .author__urls { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 20px; position: static; width: auto; padding: 0 !important; margin: 0; border: 0; border-radius: 0; background: none; box-shadow: none; list-style: none; }
   .author__urls:before, .author__urls:after { display: none; }
-  .author__urls li { margin: 0; white-space: nowrap; font-size: 14px; }
+  .author__urls li { margin: 0; white-space: nowrap; font-size: 16px; }
   .author__urls a { display: inline; padding: 0; text-decoration: none; }
   .author__urls a:hover { text-decoration: underline; }
   .author__urls .fa, .author__urls .fas, .author__urls .fab { color: #202124; }
