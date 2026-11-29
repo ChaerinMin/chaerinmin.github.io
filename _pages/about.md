@@ -28,6 +28,8 @@ Before coming to Brown, I received by Master's degree in Computer Science at [Ha
 I completed my Bachelor's degree at [University of Seoul](https://www.uos.ac.kr/en/main.do).
 Feel free to reach out to me for future exciting collaboration!
 
+<!-- intro-end -->
+
 # 📢 News 
 - *2026.07*: I’m selected as a [Outstanding Reviewer](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer) of ECCV 2026!
 - *2026.06*: [MotionSplicer]() is accepted to ECCV 2026! See you at Malmö&nbsp;🇸🇪
@@ -94,7 +96,7 @@ Feel free to reach out to me for future exciting collaboration!
 
 Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Keskin, Srinath Sridhar
 
-<span style="color:black">CVPR 2025 <span style="color:#CC0000 "><i>Highlight</i></span></span> (Top <span style="color:#CC0000">2.98%</span> out of valid submissions)
+<span style="color:black">CVPR 2025 <span class="recognition-chip">Highlight</span></span> (Top <span style="color:#CC0000">2.98%</span> out of valid submissions)
 
 <!-- <span style="color:grey">In Submission</span> -->
 [**Paper**](https://arxiv.org/abs/2412.02690) [**Project**](https://ivl.cs.brown.edu/research/foundhand.html) [**Code**](https://github.com/arthurchen0518/FoundHand) [**Demo**](https://huggingface.co/spaces/Chaerin5/FoundHand)
@@ -222,7 +224,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 
 # 📖 Services
 - Reviewer for T-PAMI'24, SIGGRAPHP'25, AAAI'26, WACV'26, CVPR'24'25'26, ECCV'24'26, RA-L'26
-- ⭐️ Outstanding reviewer ⭐️ of [CVPR 2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) and [ECCV 2026](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer)
+- ⭐️ <span class="recognition-chip">Outstanding reviewer</span> ⭐️ of [CVPR 2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) and [ECCV 2026](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer)
 - Junior Organizer for [1st 4DWorldModels Workshop](https://ivl.cs.brown.edu/4dworldmodels) at CVPR 2026
 
 # 📖 Educations
@@ -231,7 +233,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
   <article markdown="1" class="post-content"> -->
 - *2023.09 - current*, Ph.D. in Computer Science, [Brown University](https://www.brown.edu/) (GPA: 4.0/4.0)
 - *2021.09 - 2023.08*, M.S. in Computer Science, [Hanyang University](https://www.hanyang.ac.kr/web/eng) (GPA: 4.0/4.0)
-- *2017.03 - 2021.08*, B.S. in Electrical and Computer Engineering, [University of Seoul](https://www.uos.ac.kr/en/main.do) (GPA: 4.3/4.5, <span style="color:#CC0000 ">2nd place</span>)
+- *2017.03 - 2021.08*, B.S. in Electrical and Computer Engineering, [University of Seoul](https://www.uos.ac.kr/en/main.do) (GPA: 4.3/4.5, <span class="recognition-chip">2nd place</span>)
   <!-- </article>
 <!-- </details> --> 
 
