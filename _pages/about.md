@@ -182,7 +182,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
     </div>
     <p style="font-size: 1.0em;">Student Researcher (mentor: <a href="https://www.linkedin.com/in/hongsheng-yu-05788059/">Hongsheng Yu</a>)</p>
     <p class="experience-timeline__location">Mountain View / San Jose</p>
-    <p class="experience-timeline__research"><em>Camera pose estimation given semantic floorplan -> ICRA 2026</em></p>
+    <p class="experience-timeline__research"><em>Camera pose estimation on semantic floorplan -> ICRA 2026</em></p>
     
   </div>
 </div>
