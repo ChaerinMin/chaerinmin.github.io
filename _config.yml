@@ -29,7 +29,7 @@ author:
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=nQJqJLMAAAAJ&hl=en&oi=ao&sortby=pubdate"
-  cv               : "pdf/CV_ChaerinMin_260727.pdf"
+  cv               : "pdf/CV_ChaerinMin.pdf"
   email            : "chaerin_min@brown.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
@@ -67,6 +67,7 @@ include:
   - _pages
   - files
 exclude:
+  - cv
   - docs
   - google_scholar_crawler
   - "*.sublime-project"

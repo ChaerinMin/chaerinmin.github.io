@@ -1,0 +1,126 @@
+\documentclass[10pt,letterpaper]{article}
+
+% Compile with XeLaTeX or Tectonic. Text wraps and pages flow automatically.
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec}
+\IfFileExists{/Applications/Microsoft Word.app/Contents/Resources/DFonts/pala.ttf}{
+  \setmainfont{pala.ttf}[
+    Path={/Applications/Microsoft Word.app/Contents/Resources/DFonts/},
+    BoldFont=palab.ttf, ItalicFont=palai.ttf, BoldItalicFont=palabi.ttf]
+}{
+  \setmainfont{TeX Gyre Pagella}
+}
+\usepackage{enumitem,tabularx,titlesec,needspace,xcolor}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.04}
+\setlist[itemize]{leftmargin=1.5em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{}[\titlerule]
+\titlespacing*{\section}{0pt}{13pt}{6pt}
+\pagestyle{plain}
+\urlstyle{same}
+
+% A wrapping left column and a right-aligned date. No page coordinates.
+\newcommand{\datedline}[2]{%
+  \par\noindent\begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}%
+    #1 & #2
+  \end{tabularx}\par}
+\newcommand{\institution}[2]{\Needspace{5\baselineskip}\datedline{\textbf{#1}}{#2}}
+
+\begin{document}
+
+\begin{flushright}
+  {\small\color{gray}Last updated: Nov 28, 2026}
+\end{flushright}
+\begin{center}
+  {\LARGE\bfseries Chaerin Min}
+\end{center}
+\begin{flushright}
+  \href{mailto:chaerin_min@brown.edu}{chaerin\_min@brown.edu}\\
+  \url{https://chaerinmin.github.io/}
+\end{flushright}
+
+\section*{RESEARCH INTERESTS}
+\textbf{Spatial Intelligence}: building AI systems that can perceive, generate, and reason the space and time of the 3D physical world.
+
+\section*{PUBLICATIONS}
+\begin{itemize}[label={},leftmargin=1em,itemsep=8pt]
+  \item \textbf{Chaerin Min}, Praccho Muna-Mcquay, Tao Lu, James Tompkin, Srinath Sridhar, “MotionSplicer: Controllable Motion Editing for 4D Scenes”, The 19th European Conference on Computer Vision \textbf{(ECCV), 2026.}
+
+  \item \textbf{Chaerin Min}, Hongsheng Yu, Fengtao Fan, Srinath Sridhar, Qiuxuan Wu, Chao Guo, “SLoFT: End-to-End Semantic Localization with Floorplan and Transformer”, IEEE International Conference on Robotics and Automation \textbf{(ICRA), 2026}.
+
+  \item Kefan Chen*, \textbf{Chaerin Min*}, Linguang Zhang, Shreyas Hampali, Cem Keskin, and Srinath Sridhar, “FoundHand: Large-Scale Domain-Specific Learning for Controllable Hand Image Generation”, IEEE/CVF Conference on Computer Vision and Pattern Recognition \textbf{(CVPR), 2025. Highlight}
+
+  \item \textbf{Chaerin Min*}, Sehyun Cha*, Changhee Won, and Jongwoo Lim, “Fast Spatial Reasoning of Implicit 3D maps through Explicit Near-Far Sampling Range Prediction”, IEEE/RSJ International Conference on Intelligent Robots and Systems \textbf{(IROS), 2024.}
+
+  \item \textbf{Chaerin Min}, Tae Hyun Kim, and Jongwoo Lim, “Meta-Learning for Adaptation of Deep Optical Flow Networks”, Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision \textbf{(WACV), 2023.}
+\end{itemize}
+
+\section*{INTERNSHIPS \& RESEARCH ASSISTANT}
+\Needspace{5\baselineskip}
+\textbf{Google,} Mountain View / San Jose, CA. \textit{Mentor: Hongsheng Yu}
+\datedline{\textit{Student Researcher,} Visual localization. Published to ICRA 2026}
+  {\begin{tabular}[t]{@{}r@{}}Jun. 2025 – Sep. 2025,\\May. 2026 - Dec. 2026\end{tabular}}
+
+\Needspace{4\baselineskip}
+\textbf{Interactive 3D Vision \& Learning Lab, Brown University}
+\datedline{\textit{Research Assistant}, 3D Computer Vision. Published to CVPR 2025 and ECCV 2026}{Sep. 2023 \textasciitilde{}}
+
+\Needspace{5\baselineskip}
+\textbf{Multipleye Co.}
+\datedline{\textit{Research Intern}, Neural rendering in large real indoor. Published to IROS 2024}{Sep. 2022 – May 2023}
+\datedline{\textit{Research Intern,} Localization using event camera. Achieved a patent}{Jul. 2021 – Aug. 2021}
+
+\Needspace{4\baselineskip}
+\textbf{Computer Vision Lab., HYU}
+\datedline{\textit{Research Assistant}, Domain adaptation in optical flow. Published to WACV 2023}{Sep. 2021 – Aug. 2023}
+
+\section*{SERVICES}
+\begin{itemize}
+  \item Reviewer for T-PAMI’24, SIGGRAPH’25, AAAI’26, WACV’26, ECCV’24’26, RA-L'26 CVPR’24’25’26'27
+  \item Junior Organizer for 1\textsuperscript{st} 4DWorldModels Workshop at CVPR2026
+\end{itemize}
+
+\Needspace{8\baselineskip}
+\section*{EDUCATION}
+\institution{Brown University}{Sep. 2023 – Present}
+4\textsuperscript{th} year Ph.D. student in Computer Science\\
+\textit{Advisor: Prof. Srinath Sridhar}\\
+GPA 4.0/4.0
+
+\institution{Hanyang University}{Sep. 2021 – Aug.2023}
+M.S. in Computer Science\\
+Thesis: Neural Implicit Surfaces for Large Scenes using Valid Region Sampling\\
+\textit{Advisor: Prof. Jongwoo Lim}\\
+GPA 4.0/4.0
+
+\institution{University of Seoul}{Mar. 2017 – Aug. 2021}
+B.S. in Electrical and Computer Engineering\\
+GPA 4.3/4.5 (ranked 2/64)
+
+\section*{AWARDS \& HONORS}
+\begin{itemize}
+  \item \datedline{\textbf{Outstanding Reviewer,} ECCV 2026}{Spring 2026}
+  \item \datedline{\textbf{Outstanding Reviewer,} CVPR 2025}{Spring 2025}
+  \item \datedline{\textbf{LG Electronics Fellowship}, LGE Vehicle Component Solutions}{Spring 2023}
+  \item \datedline{\textbf{BrainKorea21}, National Research Foundation}{Fall 2021}
+  \item \datedline{\textbf{ISEP Exchange}, ISEP}{Spring 2020}
+  \item \datedline{\textbf{Scholarship for Excellent Achievement}, University of Seoul}{Fall 2019}
+  \item \datedline{\textit{Merit-based} \textbf{Seongnam Scholarship}, Seongnam Scholarship Foundation}{Spring 2016}
+\end{itemize}
+
+\section*{TEACHING EXPERIENCE}
+\begin{itemize}
+  \item \datedline{\textbf{Teaching Assistant}, Introduction to Computer Vision (CSCI 1240)}{Fall 2026}
+  \item \datedline{\textbf{Teaching Assistant}, AI Expert course (Samsung Electronics)}{Summer 2023}
+  \item \datedline{\textbf{Graduate Teaching Assistant}, Computer Vision (HYU AAI0013)}{Spring 2022, Spring 2023}
+  \item \datedline{\textbf{Undergraduate Teaching Assistant}, Calculus-2 (UOS 01584)}{Fall 2019}
+\end{itemize}
+
+\section*{PATENTS}
+\begin{itemize}
+  \item “Learning method, learning device for estimating results of pose variation of camera using time series events and testing method, testing device using the same”, C. Won, \textbf{C. Min}, H. Seok, KR-Registration No. 10-2372988
+\end{itemize}
+
+\end{document}

@@ -22,7 +22,7 @@ redirect_from:
 I am a 4th-year PhD student in Computer Science at [Brown University](https://www.brown.edu/), advised by [Prof. Srinath Sridhar](https://cs.brown.edu/people/ssrinath/index.html) at the [Interactive 3D Vision & Learning Lab](https://ivl.cs.brown.edu/).
 <!-- My research focuses on <span style="background: #2c3e50; color: #fff; font-weight: 700; padding: 2px 9px; border-radius: 4px; font-size: 0.85em; letter-spacing: 0.6px; text-transform: uppercase;">Spatial Intelligence</span>: building AI systems that can perceive, generate, and reason the space and time of the 3D physcial world. -->
 I spent Summer 2025 and 2026 at Google as a Student Researcher.
-Previsouly, I received my M.S. in Computer Science at [Hanyang University](https://www.hanyang.ac.kr/web/eng), advised by [Prof. Jongwoo Lim](https://rvlab.snu.ac.kr/people/jwlim).
+Previously, I received my M.S. in Computer Science at [Hanyang University](https://www.hanyang.ac.kr/web/eng), advised by [Prof. Jongwoo Lim](https://rvlab.snu.ac.kr/people/jwlim).
 I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
 
 <!-- intro-end -->
@@ -42,7 +42,7 @@ I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
   </div>
   <div class="research-focus__card research-focus__direction">
     <h2>What’s next</h2>
-    <p>Context-rich spatial reasoning for dynamic world</p>
+    <p>Context-rich spatial reasoning for dynamic worlds</p>
   </div>
 </div>
 
@@ -55,7 +55,7 @@ I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
   <summary> &nbsp; Show more</summary>
 
   <article markdown="1" class="post-content">
-  - **January 2026** [SLoFT](http://127.0.0.1:4000/pdf/sloft.pdf) accepted to ICRA 2026.
+  - **January 2026** [SLoFT](https://chaerinmin.github.io/pdf/sloft.pdf) accepted to ICRA 2026.
   - **December 2025** [1st 4DWorldModels workshop](https://ivl.cs.brown.edu/4dworldmodels) accepted to CVPR 2026.
   - **May 2025** Selected as a [Outstanding Reviewer](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) of CVPR 2025.
   - **June 2025** Joined [Google](https://about.google/) as a Student Researcher.
