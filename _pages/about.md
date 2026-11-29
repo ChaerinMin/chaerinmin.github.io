@@ -181,8 +181,8 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
       <p class="experience-timeline__date">June 2025 - Sep. 2025, May 2026 - Dec. 2026</p>
     </div>
     <p style="font-size: 1.0em;">Student Researcher (mentor: <a href="https://www.linkedin.com/in/hongsheng-yu-05788059/">Hongsheng Yu</a>)</p>
-    <p class="experience-timeline__location">Mountain View / San Jose, CA</p>
-    <p class="experience-timeline__research"><em>Visual localization -> ICRA 2026</em></p>
+    <p class="experience-timeline__location">Mountain View / San Jose</p>
+    <p class="experience-timeline__research"><em>Camera pose estimation given semantic floorplan -> ICRA 2026</em></p>
     
   </div>
 </div>
@@ -195,7 +195,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
       <p class="experience-timeline__date">Sep. 2023 - Current</p>
     </div>
     <p>Ph.D. Research Assistant @ <a href="https://ivl.cs.brown.edu/" target="_blank">Interactive 3D Vision & Learning Lab</a></p>
-    <p class="experience-timeline__research"><em>3D reconstruction and generation -> CVPR 2025, ECCV 2026</em></p>
+    <p class="experience-timeline__research"><em>Controllable generation and 4D editing -> CVPR 2025, ECCV 2026</em></p>
     
   </div>
 </div>
@@ -207,7 +207,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
       <p class="experience-timeline__name">MultiplEYE Co.</p>
       <p class="experience-timeline__date">Sep. 2022 - May 2023</p>
     </div>
-    <p>Research Intern @ MultiplEYE</p>
+    <p>Research Intern</p>
     <p class="experience-timeline__research"><em>Neural rendering in large real indoor scenes -> IROS 2024</em></p>
     
   </div>
@@ -221,7 +221,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
       <p class="experience-timeline__date">Sep. 2021 - Aug. 2023</p>
     </div>
     <p>Master's Research Assistant @ <a href="https://rvlab.snu.ac.kr/" target="_blank"> Computer Vision Lab</a></p>
-    <p class="experience-timeline__research"><em>Cross-domain generalization in optical flow -> WACV 2023</em></p>
+    <p class="experience-timeline__research"><em>Cross-domain generalization for optical flow estimation -> WACV 2023</em></p>
     
   </div>
 </div>
@@ -239,7 +239,7 @@ Kefan Chen$$^*$$, **Chaerin Min$$^*$$**, Linguang Zhang, Shreyas Hampali, Cem Ke
 # Service <span style="font-family: Arial, sans-serif;">&amp;</span> Honors
 - **Junior Organizer** for [1st 4DWorldModels Workshop](https://ivl.cs.brown.edu/4dworldmodels) at CVPR 2026
 - <span class="recognition-chip">Outstanding reviewer</span> of [CVPR 2025](https://cvpr.thecvf.com/Conferences/2025/ProgramCommittee#all-outstanding-reviewer) (top <span style="color: #CC0000;">5.7%</span>) and [ECCV 2026](https://eccv.ecva.net/Conferences/2026/ProgramCommittee#outstanding-reviewer) (top <span style="color: #CC0000;">6.4%</span>)
-- **Reviewer** for T-PAMI, SIGGRAPHP, AAAI, WACV, CVPR, ECCV, RA-L
+- **Reviewer** for T-PAMI, SIGGRAPH, AAAI, WACV, CVPR, ECCV, RA-L
 - **Scholarships**: [LG Electronics](https://www.lg.com/global/mobility) (2022), [BrainKorea21](https://bk21four.nrf.re.kr/index.jsp) (2021), [Scholarship for Excellent Achievement](https://www.uos.ac.kr/eng/web/main) (2019), [Seongnam Scholarship](https://snjh.or.kr/EH2017/) (2016)
 
 # Educations

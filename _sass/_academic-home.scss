@@ -132,7 +132,7 @@
   .paper-box[data-research-area="perception"] .badge { background-color: #294b70; }
   .paper-box[data-research-area="generation"] .badge { background-color: #285b54; }
 
-  .paper-box { display: grid; grid-template-columns: 305px minmax(0, 1fr); gap: 28px; align-items: center; padding: 22px 0; border-bottom: 1px solid #eceef0; }
+  .paper-box { display: grid; grid-template-columns: 305px minmax(0, 1fr); gap: 28px; align-items: center; padding: 28px 0; border-bottom: 1px solid #eceef0; }
   .paper-box .paper-box-image { display: block; order: 0; width: 100%; min-width: 0; max-width: none; }
   .paper-box-image > div { position: relative; }
   .paper-box .paper-box-image img { display: block; width: 100%; max-width: 100%; height: auto; box-shadow: 0 3px 12px rgba(24, 39, 58, 0.12); border: 1px solid #eceef0; border-radius: 5px; }
@@ -214,7 +214,7 @@
     .paper-box { grid-template-columns: 230px minmax(0, 1fr); gap: 20px; }
   }
   @media (max-width: 520px) {
-    .paper-box { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 24px 0; }
+    .paper-box { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 28px 0; }
     .paper-box .paper-box-image { max-width: none; }
     .page__content > div[style*="display: flex"] { align-items: flex-start !important; gap: 18px; }
     .page__content > div[style*="display: flex"] > img { width: 64px !important; margin: 5px 0 0 !important; flex-shrink: 0; }
