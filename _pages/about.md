@@ -33,16 +33,12 @@ I completed my B.S. at [University of Seoul](https://www.uos.ac.kr/en/main.do).
   <div class="research-focus__cards">
     <div class="research-focus__card research-focus__card--perception">
       <h2>Perception <span class="research-focus__amp">&amp;</span> 3D Scene</h2>
-      <p>Context-aware spatial perception (camera, depth, and flow) and its scene representations</p>
+      <p>Spatial perception (camera, depth, and flow) and its scene representations (NeRF, 3DGS, floorplans)</p>
     </div>
     <div class="research-focus__card research-focus__card--generation">
       <h2>Generation <span class="research-focus__amp">&amp;</span> 4D Editing</h2>
       <p>Controllable generation of images and editing of dynamic 3D scenes</p>
     </div>
-  </div>
-  <div class="research-focus__card research-focus__direction">
-    <h2>What’s next</h2>
-    <p>Context-rich spatial reasoning for dynamic worlds</p>
   </div>
 </div>
 
